@@ -137,9 +137,9 @@ I am an experienced **Software & Backend Engineer**, **Desktop & Mobile Develope
   <br/>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C075%20hrs%2058%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C081%20hrs%2055%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-274%20hrs%209%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-277%20hrs%2033%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -150,7 +150,7 @@ I am an experienced **Software & Backend Engineer**, **Desktop & Mobile Develope
 ```text
 🌞 Morning                7563 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.75 % 
 🌆 Daytime                26194 commits       ███████████░░░░░░░░░░░░░░   44.15 % 
-🌃 Evening                17220 commits       ███████░░░░░░░░░░░░░░░░░░   29.03 % 
+🌃 Evening                17219 commits       ███████░░░░░░░░░░░░░░░░░░   29.02 % 
 🌙 Night                  8350 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.07 % 
 ```
 📅 **I'm Most Productive on Saturday** 
@@ -159,7 +159,7 @@ I am an experienced **Software & Backend Engineer**, **Desktop & Mobile Develope
 Monday                   8786 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.81 % 
 Tuesday                  7431 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.53 % 
 Wednesday                8492 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.31 % 
-Thursday                 8408 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.17 % 
+Thursday                 8407 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.17 % 
 Friday                   9962 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.79 % 
 Saturday                 10135 commits       ████░░░░░░░░░░░░░░░░░░░░░   17.08 % 
 Sunday                   6113 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.30 % 
@@ -172,55 +172,55 @@ Sunday                   6113 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Africa/Lagos
 
 💬 Programming Languages: 
-Python                   4 hrs 45 mins       ███████░░░░░░░░░░░░░░░░░░   27.37 % 
-TypeScript               3 hrs 21 mins       █████░░░░░░░░░░░░░░░░░░░░   19.27 % 
-Other                    3 hrs 2 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.47 % 
-Markdown                 2 hrs 42 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.59 % 
-Bash                     1 hr 23 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.02 % 
+TypeScript               4 hrs 17 mins       █████░░░░░░░░░░░░░░░░░░░░   20.84 % 
+Python                   3 hrs 23 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.52 % 
+Other                    3 hrs 16 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.91 % 
+Markdown                 2 hrs 38 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.87 % 
+Bash                     2 hrs 20 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.42 % 
 
 🔥 Editors: 
-PyCharm                  8 hrs 30 mins       ████████████░░░░░░░░░░░░░   48.93 % 
-WebStorm                 3 hrs 55 mins       ██████░░░░░░░░░░░░░░░░░░░   22.57 % 
-VS Code                  2 hrs 58 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.13 % 
-Opencode Cli             1 hr                █░░░░░░░░░░░░░░░░░░░░░░░░   05.79 % 
-CLion                    45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.37 % 
+WebStorm                 6 hrs 8 mins        ███████░░░░░░░░░░░░░░░░░░   29.87 % 
+PyCharm                  5 hrs 40 mins       ███████░░░░░░░░░░░░░░░░░░   27.62 % 
+VS Code                  4 hrs 4 mins        █████░░░░░░░░░░░░░░░░░░░░   19.81 % 
+CLion                    2 hrs 46 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.47 % 
+Opencode Cli             1 hr 39 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.07 % 
 
 🐱‍💻 Projects: 
-spoken-api               9 hrs               █████████████░░░░░░░░░░░░   51.73 % 
-spoken-ui                3 hrs 55 mins       ██████░░░░░░░░░░░░░░░░░░░   22.54 % 
-aniebietafia             3 hrs 10 mins       █████░░░░░░░░░░░░░░░░░░░░   18.22 % 
-KnotAfrik                44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.30 % 
-KnoaxedUI                29 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.78 % 
+spoken-api               6 hrs 19 mins       ████████░░░░░░░░░░░░░░░░░   30.77 % 
+spoken-ui                5 hrs 50 mins       ███████░░░░░░░░░░░░░░░░░░   28.40 % 
+KnotAfrik                3 hrs 2 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.80 % 
+aniebietafia             2 hrs 49 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.77 % 
+KnoaxedUI                1 hr 22 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.72 % 
 
 💻 Operating System: 
-Windows                  17 hrs 23 mins      █████████████████████████   99.96 % 
-Linux                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
+Windows                  20 hrs 33 mins      █████████████████████████   99.97 % 
+Linux                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 10 hrs 47 mins (62.05%)
+⏱ AI Coding Time: 11 hrs 12 mins (54.53%)
 
-✍️ 387 lines written by AI, 249 lines written by hand (60.85% AI-written)
+✍️ 1,450 lines written by AI, 7,735 lines written by hand (15.79% AI-written)
 
-🔤 7,387,249 Input Tokens, 1,311,822 Output Tokens
+🔤 7,756,194 Input Tokens, 1,164,906 Output Tokens
 
-💵 $1184.33 Estimated AI Cost This Week
+💵 $726.04 Estimated AI Cost This Week
 
-🧠 23 AI Sessions, 38 AI Prompts
+🧠 25 AI Sessions, 42 AI Prompts
 
-DeepSeek                 397 lines           █████████████████████████   100.00 % 
+DeepSeek                 1,529 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 60.85% of written lines came from AI
-📄 Detailed Prompter — average 1,281 characters per prompt
+🧑‍💻 Mostly Hands-On — 15.79% of written lines came from AI
+📄 Detailed Prompter — average 1,291 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
-🔍 Hands-On Reviewer — 59.65% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 84.08% of changed lines were hand-edited
 ```
 
 
- Last Updated on 02/12/2026 23:22:52 UTC
+ Last Updated on 02/12/2026 23:42:16 UTC
 <!--END_SECTION:waka-->
 
 </details>
