@@ -137,9 +137,9 @@ I am an experienced **Software & Backend Engineer**, **Desktop & Mobile Develope
   <br/>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C092%20hrs%2057%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C094%20hrs%2052%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-286%20hrs%2041%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-288%20hrs%2032%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -172,55 +172,55 @@ Sunday                   6125 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Africa/Lagos
 
 💬 Programming Languages: 
-TypeScript               6 hrs 6 mins        ███████░░░░░░░░░░░░░░░░░░   26.16 % 
-Markdown                 3 hrs 7 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.42 % 
-Rust                     2 hrs 50 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.19 % 
-Other                    2 hrs 14 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.60 % 
-Bash                     2 hrs 13 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.55 % 
+TypeScript               5 hrs 53 mins       ██████░░░░░░░░░░░░░░░░░░░   24.86 % 
+Rust                     3 hrs 52 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.35 % 
+Markdown                 3 hrs 32 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.92 % 
+Bash                     2 hrs 15 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.54 % 
+JSON                     1 hr 36 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.77 % 
 
 🔥 Editors: 
-CLion                    11 hrs 36 mins      ████████████░░░░░░░░░░░░░   49.74 % 
-WebStorm                 6 hrs 13 mins       ███████░░░░░░░░░░░░░░░░░░   26.69 % 
-PyCharm                  2 hrs 22 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.20 % 
-VS Code                  2 hrs 5 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.95 % 
-Opencode Cli             44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.17 % 
+CLion                    13 hrs 31 mins      ██████████████░░░░░░░░░░░   57.00 % 
+WebStorm                 5 hrs 3 mins        █████░░░░░░░░░░░░░░░░░░░░   21.32 % 
+VS Code                  2 hrs 5 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.80 % 
+PyCharm                  2 hrs 3 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.70 % 
+Opencode Cli             44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.12 % 
 
 🐱‍💻 Projects: 
-KnotAfrik                6 hrs 17 mins       ███████░░░░░░░░░░░░░░░░░░   26.96 % 
-kainos                   4 hrs 47 mins       █████░░░░░░░░░░░░░░░░░░░░   20.53 % 
-spoken-ui                4 hrs 44 mins       █████░░░░░░░░░░░░░░░░░░░░   20.33 % 
-KnoaxedAdmin             2 hrs 55 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.54 % 
-spoken-api               2 hrs 13 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.56 % 
+KnotAfrik                8 hrs 12 mins       █████████░░░░░░░░░░░░░░░░   34.58 % 
+kainos                   4 hrs 47 mins       █████░░░░░░░░░░░░░░░░░░░░   20.20 % 
+spoken-ui                4 hrs 20 mins       █████░░░░░░░░░░░░░░░░░░░░   18.30 % 
+KnoaxedAdmin             2 hrs 55 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.34 % 
+KnoaxedUI                2 hrs 2 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.61 % 
 
 💻 Operating System: 
-Windows                  23 hrs 19 mins      █████████████████████████   99.97 % 
+Windows                  23 hrs 42 mins      █████████████████████████   99.97 % 
 Linux                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 16 hrs 29 mins (70.66%)
+⏱ AI Coding Time: 17 hrs 21 mins (73.16%)
 
-✍️ 15,822 lines written by AI, 7,591 lines written by hand (67.58% AI-written)
+✍️ 17,603 lines written by AI, 7,594 lines written by hand (69.86% AI-written)
 
-🔤 9,120,525 Input Tokens, 1,555,048 Output Tokens
+🔤 9,203,438 Input Tokens, 1,584,014 Output Tokens
 
-💵 $769.22 Estimated AI Cost This Week
+💵 $817.18 Estimated AI Cost This Week
 
-🧠 30 AI Sessions, 60 AI Prompts
+🧠 29 AI Sessions, 62 AI Prompts
 
-DeepSeek                 16,337 lines        █████████████████████████   100.00 % 
+DeepSeek                 18,120 lines        █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 67.58% of written lines came from AI
-📄 Detailed Prompter — average 962 characters per prompt
+🤖 AI-Driven — 69.86% of written lines came from AI
+📄 Detailed Prompter — average 856 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 32.55% of changed lines were hand-edited
+🚀 High AI Trust — 30.32% of changed lines were hand-edited
 ```
 
 
- Last Updated on 06/12/2026 23:25:03 UTC
+ Last Updated on 06/12/2026 23:41:52 UTC
 <!--END_SECTION:waka-->
 
 </details>
