@@ -172,55 +172,54 @@ Sunday                   6178 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Africa/Lagos
 
 💬 Programming Languages: 
-TypeScript               5 hrs 53 mins       ██████░░░░░░░░░░░░░░░░░░░   24.86 % 
-Rust                     3 hrs 52 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.35 % 
-Markdown                 3 hrs 32 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.92 % 
-Bash                     2 hrs 15 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.54 % 
-JSON                     1 hr 36 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.77 % 
+Rust                     5 hrs 48 mins       ██████░░░░░░░░░░░░░░░░░░░   22.46 % 
+TypeScript               5 hrs 25 mins       █████░░░░░░░░░░░░░░░░░░░░   20.96 % 
+Markdown                 3 hrs 43 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.43 % 
+Other                    2 hrs 30 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.69 % 
+Bash                     2 hrs 15 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.75 % 
 
 🔥 Editors: 
-CLion                    13 hrs 31 mins      ██████████████░░░░░░░░░░░   57.00 % 
-WebStorm                 5 hrs 3 mins        █████░░░░░░░░░░░░░░░░░░░░   21.32 % 
-VS Code                  2 hrs 5 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.80 % 
-PyCharm                  2 hrs 3 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.70 % 
-Opencode Cli             44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.12 % 
+CLion                    16 hrs 19 mins      ████████████████░░░░░░░░░   63.14 % 
+WebStorm                 5 hrs 9 mins        █████░░░░░░░░░░░░░░░░░░░░   19.93 % 
+PyCharm                  2 hrs 3 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.98 % 
+VS Code                  1 hr 19 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.12 % 
+Opencode Cli             44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.86 % 
 
 🐱‍💻 Projects: 
-KnotAfrik                8 hrs 12 mins       █████████░░░░░░░░░░░░░░░░   34.58 % 
-kainos                   4 hrs 47 mins       █████░░░░░░░░░░░░░░░░░░░░   20.20 % 
-spoken-ui                4 hrs 20 mins       █████░░░░░░░░░░░░░░░░░░░░   18.30 % 
-KnoaxedAdmin             2 hrs 55 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.34 % 
-KnoaxedUI                2 hrs 2 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.61 % 
+KnotAfrik                9 hrs 59 mins       ██████████░░░░░░░░░░░░░░░   38.66 % 
+spoken-ui                5 hrs 25 mins       █████░░░░░░░░░░░░░░░░░░░░   20.98 % 
+kainos                   4 hrs 47 mins       █████░░░░░░░░░░░░░░░░░░░░   18.53 % 
+KnoaxedAdmin             2 hrs 55 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.32 % 
+KnoaxedUI                1 hr 36 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.23 % 
 
 💻 Operating System: 
-Windows                  23 hrs 42 mins      █████████████████████████   99.97 % 
-Linux                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
+Windows                  25 hrs 51 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 17 hrs 21 mins (73.16%)
+⏱ AI Coding Time: 20 hrs 29 mins (79.23%)
 
-✍️ 17,603 lines written by AI, 7,594 lines written by hand (69.86% AI-written)
+✍️ 17,603 lines written by AI, 7,568 lines written by hand (69.93% AI-written)
 
-🔤 9,203,438 Input Tokens, 1,584,014 Output Tokens
+🔤 10,250,776 Input Tokens, 1,818,118 Output Tokens
 
-💵 $817.18 Estimated AI Cost This Week
+💵 $960.29 Estimated AI Cost This Week
 
-🧠 29 AI Sessions, 62 AI Prompts
+🧠 31 AI Sessions, 67 AI Prompts
 
 DeepSeek                 18,120 lines        █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 69.86% of written lines came from AI
-📄 Detailed Prompter — average 856 characters per prompt
+🤖 AI-Driven — 69.93% of written lines came from AI
+📄 Detailed Prompter — average 810 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 30.32% of changed lines were hand-edited
+🚀 High AI Trust — 30.15% of changed lines were hand-edited
 ```
 
 
- Last Updated on 08/12/2026 01:24:47 UTC
+ Last Updated on 08/12/2026 01:43:12 UTC
 <!--END_SECTION:waka-->
 
 </details>
