@@ -137,90 +137,16 @@ I am an experienced **Software & Backend Engineer**, **Desktop & Mobile Develope
   <br/>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C158%20hrs%2047%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C160%20hrs%2056%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-358%20hrs%2020%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-361%20hrs%2056%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-74.97%20million%20lines%20of%20code-blue?style=flat)
-
-**I'm an Early 🐤** 
-
-```text
-🌞 Morning                8365 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.37 % 
-🌆 Daytime                27365 commits       ███████████░░░░░░░░░░░░░░   43.73 % 
-🌃 Evening                17981 commits       ███████░░░░░░░░░░░░░░░░░░   28.74 % 
-🌙 Night                  8862 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.16 % 
-```
-📅 **I'm Most Productive on Saturday** 
-
-```text
-Monday                   9211 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.72 % 
-Tuesday                  8030 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.83 % 
-Wednesday                8812 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.08 % 
-Thursday                 8944 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.29 % 
-Friday                   10392 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.61 % 
-Saturday                 10619 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.97 % 
-Sunday                   6565 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.49 % 
-```
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-74.99%20million%20lines%20of%20code-blue?style=flat)
 
 
-📊 **This Week I Spent My Time On** 
-
-```text
-🕑︎ Time Zone: Africa/Lagos
-
-💬 Programming Languages: 
-Other                    13 hrs 59 mins      ████████░░░░░░░░░░░░░░░░░   33.08 % 
-Rust                     10 hrs 41 mins      ██████░░░░░░░░░░░░░░░░░░░   25.28 % 
-Markdown                 3 hrs 36 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.53 % 
-TypeScript               3 hrs 6 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.34 % 
-YAML                     2 hrs 13 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.26 % 
-
-🔥 Editors: 
-CLion                    28 hrs 48 mins      █████████████████░░░░░░░░   68.11 % 
-WebStorm                 6 hrs 26 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.21 % 
-VS Code                  3 hrs 45 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.87 % 
-OpenCode                 1 hr 24 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.31 % 
-Opencode Cli             1 hr 13 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.91 % 
-
-🐱‍💻 Projects: 
-KnotAfrik                23 hrs 22 mins      ██████████████░░░░░░░░░░░   55.26 % 
-KnoaxedAdmin             9 hrs 7 mins        █████░░░░░░░░░░░░░░░░░░░░   21.57 % 
-KnoaxedUI                4 hrs 34 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.83 % 
-elixir                   3 hrs 21 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.95 % 
-module_3                 50 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.01 % 
-
-💻 Operating System: 
-Windows                  39 hrs 57 mins      ████████████████████████░   94.45 % 
-Linux                    2 hrs 20 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.55 % 
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-⏱ AI Coding Time: 38 hrs 19 mins (90.57%)
-
-✍️ 0 lines written by AI, 1,503 lines written by hand (0.0% AI-written)
-
-🔤 40,118,392 Input Tokens, 5,713,122 Output Tokens
-
-💵 $1615.26 Estimated AI Cost This Week
-
-🧠 44 AI Sessions, 157 AI Prompts
-
-DeepSeek                 53 lines            █████████████████████████   100.00 % 
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📄 Detailed Prompter — average 875 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
-```
-
-
- Last Updated on 24/12/2026 23:30:33 UTC
+ Last Updated on 24/12/2026 23:47:29 UTC
 <!--END_SECTION:waka-->
 
 </details>
