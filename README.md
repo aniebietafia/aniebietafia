@@ -137,90 +137,16 @@ I am an experienced **Software & Backend Engineer**, **Desktop & Mobile Develope
   <br/>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C178%20hrs%2043%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C180%20hrs%207%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-384%20hrs-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-385%20hrs%207%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-84.13%20million%20lines%20of%20code-blue?style=flat)
 
-**I'm an Early 🐤** 
 
-```text
-🌞 Morning                8789 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.65 % 
-🌆 Daytime                28025 commits       ███████████░░░░░░░░░░░░░░   43.54 % 
-🌃 Evening                18362 commits       ███████░░░░░░░░░░░░░░░░░░   28.53 % 
-🌙 Night                  9190 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.28 % 
-```
-📅 **I'm Most Productive on Saturday** 
-
-```text
-Monday                   9447 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.68 % 
-Tuesday                  8301 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.90 % 
-Wednesday                9060 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.08 % 
-Thursday                 9230 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.34 % 
-Friday                   10646 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.54 % 
-Saturday                 10927 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.98 % 
-Sunday                   6755 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.49 % 
-```
-
-
-📊 **This Week I Spent My Time On** 
-
-```text
-🕑︎ Time Zone: Africa/Lagos
-
-💬 Programming Languages: 
-Other                    9 hrs 35 mins       █████████░░░░░░░░░░░░░░░░   36.30 % 
-Rust                     7 hrs 57 mins       ████████░░░░░░░░░░░░░░░░░   30.16 % 
-Bash                     2 hrs 12 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.35 % 
-Markdown                 2 hrs 11 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.30 % 
-Python                   1 hr 41 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.40 % 
-
-🔥 Editors: 
-CLion                    12 hrs 41 mins      ████████████░░░░░░░░░░░░░   48.96 % 
-VS Code                  5 hrs 46 mins       ██████░░░░░░░░░░░░░░░░░░░   22.27 % 
-PyCharm                  3 hrs 40 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.17 % 
-WebStorm                 1 hr 40 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.49 % 
-Opencode Cli             1 hr 18 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.04 % 
-
-🐱‍💻 Projects: 
-knoaxedapi               13 hrs 52 mins      █████████████░░░░░░░░░░░░   53.55 % 
-KnoaxedAdmin             4 hrs 27 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.18 % 
-KnotAfrik                3 hrs 4 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.85 % 
-knoaxedweb               58 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.78 % 
-module_1                 56 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.61 % 
-
-💻 Operating System: 
-Windows                  24 hrs 11 mins      ███████████████████████░░   93.38 % 
-Linux                    1 hr 42 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.62 % 
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-⏱ AI Coding Time: 22 hrs 4 mins (85.2%)
-
-✍️ 0 lines written by AI, 252 lines written by hand (0.0% AI-written)
-
-🔤 43,937,582 Input Tokens, 5,000,850 Output Tokens
-
-💵 $1467.97 Estimated AI Cost This Week
-
-🧠 30 AI Sessions, 96 AI Prompts
-
-DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📚 Verbose Prompter — average 3,421 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
-🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
-```
-
-
- Last Updated on 01/01/2027 23:29:54 UTC
+ Last Updated on 01/01/2027 23:48:04 UTC
 <!--END_SECTION:waka-->
 
 </details>
